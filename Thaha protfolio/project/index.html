@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/9e65079b88.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <!-- <img src="" alt="logo"> -->
+                <div class="logo">
+                    <h4>THA<span>HA</span></h4>
+                </div>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#Services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <!-- <i class="fa-solid fa-xmark" onclick="closemenu()"></i> -->
+                </ul>
+                <!-- <i class="fa-solid fa-bars" onclick="openmenu()"></i> -->
+                <i class="fa-solid fa-bars" id="menu-btn"></i>
+                <i class="fa-solid fa-xmark" id="close-btn"></i>
+
+
+            </nav>
+            <div class="header-text">
+                <p>SOFTWARE DEVELOPER </p>
+                <h1>Hi, I'm <span><br>MUHAMMED </span>THAHA</h1>
+            </div>
+        </div>
+    </div>
+    <!-- ABOUT ME -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>A passionate Full-Stack Developer specializing in HTML
+                        ,CSS and JavaScript, focused on building scalable,<br> high-performance web applications
+                        with clean, user-centered design. Dedicated to delivering impactful
+                        digital solutions.</p><br><br>
+
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designing Website interfaces</li><br>
+                            <li><span>Web Developer<br></span> Python, JavaScript ,SQL, HTML, CSS</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2025 - Present</span><br>Intern Software Developer at Techolas
+                                Technologies</li><br>
+                            <li><span>2025 Jan - 2025 April<br></span> Freelance Frontend Design
+                                (Client Projects)<br>Delivered stunning and responsive website frontend designs for
+                                <br>diverse clients,
+                                focusing on modern UI/UX principles.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2024 - Currently</span><br> Bachelor of Commerce,IGNOU OPEN UNIVRSITY<br>
+                                (2 YEAR) ON GOING</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- #SERVICES -->
+    <section id="Services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+
+            <div class="services-list">
+                <div class="service-box">
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. Quia
+                        aperiam culpa <br>assumenda sequi deserunt.</p>
+                    <a href="#">Learn more</a>
+                </div>
+
+                <div class="service-box">
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing
+                        elit. Magni, repellendus.</p>
+                    <a href="#">Learn more</a>
+                </div>
+
+                <div class="service-box">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h2>Web Developer</h2>
+                    <p>I create fast, responsive, and SEO-friendly<br> websites
+                        using modern web technologies <br>like HTML, CSS, JavaScript, and React.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+    </div>
+
+    <!-- #protfolio# -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.jpg">
+                    <div class="layer">
+                        <h3>E-commerce Platform</h3>
+                        <p>a platform where users can browse products, view details,
+                            and possibly<br> make purchases.
+                            Using HTML, CSS,<br>JavaScript is perfect for the front-end<br> part
+                            (the part users see and interact with).</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="images/work-2.jpg">
+                    <div class="layer">
+                        <h3>College Management<br> Frontend Website</h3>
+                        <p>Designed and implemented the complete frontend and user interface
+                            for a school<br> management system. Focused on
+                            intuitive navigation, clean aesthetics, and
+                            responsive layouts to ensure a seamless<br> user
+                            experience across devices..</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.jpg">
+                    <div class="layer">
+                        <h3>Resturant Website</h3>
+                        <p>a platform where users can browse products,view details,
+                            and possibly make purchases.
+                            Using HTML, CSS, and <br>JavaScript is perfect for the front-end part
+                            (the part users see and interact with).</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+
+    <!-- #contact -->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p> <i class="fa-solid fa-paper-plane"></i>thahakt88@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> 8714285909</p>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/thahakt"><i class="fa-brands fa-square-github"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fa-brands fa-square-instagram"></i></a>
+                    </div><br>
+                    <a href="images/MUHAMMED THAHA .pdf.pdf" download class="btn btn2">Download CV </a>
+                </div>
+
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright @ Thaha 2025</p>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+    </script>
+
+    <script>
+        const menu = document.querySelector("nav ul");
+        const menuBtn = document.querySelector(".fa-bars");
+        const closeBtn = document.querySelector(".fa-xmark");
+
+
+        menuBtn.addEventListener("click", () => {
+            menu.classList.add("show");
+        });
+
+        closeBtn.addEventListener("click", () => {
+            menu.classList.remove("show");
+        });
+    </script>
+
+
+
+
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzii5X4IZFzWc4ThMSy-yOMy2-lPi1OVQm82H-nVCBjWSY0AeoXt5etaRf3jjaxxGq1sQ/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = "Message sent successfully"
+                    setTimeout(function () {
+                        msg.innerHTML = ""
+
+                    }, 5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+
+
+</body>
+
+</html>
